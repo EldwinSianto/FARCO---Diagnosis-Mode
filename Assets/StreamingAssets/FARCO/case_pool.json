@@ -1,0 +1,9963 @@
+[
+  {
+    "symptoms": [
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9748,
+    "margin": 0.9672,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9994,
+    "margin": 0.9991,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9183,
+    "margin": 0.8944,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "stomach_pain",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9899,
+    "margin": 0.9801,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9645,
+    "margin": 0.9525,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "diarrhea",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9962,
+    "margin": 0.9928,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9829,
+    "margin": 0.9668,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "diarrhea",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "answer": "Diare",
+    "confidence": 0.9341,
+    "margin": 0.8968,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "diarrhea",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.8791,
+    "margin": 0.8185,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "diarrhea",
+      "stomach_pain",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.921,
+    "margin": 0.8479,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "vomiting",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.7215,
+    "margin": 0.5135,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "vomiting",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9831,
+    "margin": 0.9735,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "vomiting",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9996,
+    "margin": 0.9993,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "vomiting",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.977,
+    "margin": 0.9573,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "vomiting",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Maag",
+    "confidence": 0.8589,
+    "margin": 0.7336,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "vomiting",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9024,
+    "margin": 0.8228,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "vomiting",
+      "stomach_pain",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9347,
+    "margin": 0.8699,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "vomiting",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9855,
+    "margin": 0.974,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "vomiting",
+      "diarrhea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "answer": "Diare",
+    "confidence": 0.8956,
+    "margin": 0.8265,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "vomiting",
+      "diarrhea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.791,
+    "margin": 0.5879,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "vomiting",
+      "diarrhea",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9804,
+    "margin": 0.9612,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "vomiting",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.978,
+    "margin": 0.956,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "vomiting",
+      "diarrhea",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "answer": "Diare",
+    "confidence": 0.982,
+    "margin": 0.9663,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "vomiting",
+      "diarrhea",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9726,
+    "margin": 0.9496,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9196,
+    "margin": 0.8663,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.995,
+    "margin": 0.9905,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9821,
+    "margin": 0.9677,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Maag",
+    "confidence": 0.9768,
+    "margin": 0.9614,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9658,
+    "margin": 0.9488,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.979,
+    "margin": 0.9653,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "diarrhea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "answer": "Diare",
+    "confidence": 0.9591,
+    "margin": 0.9338,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "diarrhea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9701,
+    "margin": 0.9538,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "diarrhea",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.7498,
+    "margin": 0.5054,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9217,
+    "margin": 0.8437,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "diarrhea",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "answer": "Diare",
+    "confidence": 0.9541,
+    "margin": 0.9092,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "diarrhea",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.8652,
+    "margin": 0.7317,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "vomiting"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9398,
+    "margin": 0.902,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Maag",
+    "confidence": 0.8337,
+    "margin": 0.6834,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9874,
+    "margin": 0.9752,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9978,
+    "margin": 0.9959,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Maag",
+    "confidence": 0.9955,
+    "margin": 0.9914,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9958,
+    "margin": 0.9921,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9946,
+    "margin": 0.9895,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "diarrhea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "answer": "Diare",
+    "confidence": 0.9909,
+    "margin": 0.9831,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "diarrhea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9938,
+    "margin": 0.9906,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9546,
+    "margin": 0.9092,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.8066,
+    "margin": 0.6189,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.8149,
+    "margin": 0.6743,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.8794,
+    "margin": 0.7908,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.7452,
+    "margin": 0.6044,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "stomach_pain",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9499,
+    "margin": 0.9199,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.7257,
+    "margin": 0.575,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "diarrhea",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9422,
+    "margin": 0.9072,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9654,
+    "margin": 0.941,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "diarrhea",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.8729,
+    "margin": 0.7896,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "vomiting"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.8668,
+    "margin": 0.7398,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "vomiting",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.7637,
+    "margin": 0.6027,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "vomiting",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.708,
+    "margin": 0.51,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "vomiting",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9329,
+    "margin": 0.8789,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "vomiting",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9689,
+    "margin": 0.9436,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "nausea"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.7396,
+    "margin": 0.5043,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "nausea",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9757,
+    "margin": 0.9601,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "nausea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.8995,
+    "margin": 0.8386,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "nausea",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Maag",
+    "confidence": 0.8625,
+    "margin": 0.7921,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "nausea",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.7987,
+    "margin": 0.6702,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "nausea",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.957,
+    "margin": 0.9156,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "nausea",
+      "vomiting",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9939,
+    "margin": 0.9916,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "muscle_pain",
+      "nausea",
+      "vomiting",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9602,
+    "margin": 0.945,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.7983,
+    "margin": 0.6093,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.7934,
+    "margin": 0.6347,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9281,
+    "margin": 0.8769,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "stomach_pain",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9738,
+    "margin": 0.9608,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.7581,
+    "margin": 0.6117,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "diarrhea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.8019,
+    "margin": 0.7275,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "diarrhea",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9186,
+    "margin": 0.8604,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.944,
+    "margin": 0.8997,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "diarrhea",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "answer": "Diare",
+    "confidence": 0.9059,
+    "margin": 0.8566,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "diarrhea",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9409,
+    "margin": 0.9089,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "vomiting"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.8851,
+    "margin": 0.7805,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "vomiting",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.8806,
+    "margin": 0.7911,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "vomiting",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9697,
+    "margin": 0.9462,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "vomiting",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Maag",
+    "confidence": 0.7449,
+    "margin": 0.5721,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "vomiting",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.819,
+    "margin": 0.7261,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "vomiting",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9721,
+    "margin": 0.9509,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.9358,
+    "margin": 0.8767,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.8675,
+    "margin": 0.781,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.8806,
+    "margin": 0.8141,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.8445,
+    "margin": 0.6987,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.771,
+    "margin": 0.559,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Maag",
+    "confidence": 0.9061,
+    "margin": 0.8241,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.8678,
+    "margin": 0.7638,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "diarrhea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.8211,
+    "margin": 0.6612,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "diarrhea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.7339,
+    "margin": 0.5027,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.8245,
+    "margin": 0.7288,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "vomiting"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.8479,
+    "margin": 0.7467,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "vomiting",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.7325,
+    "margin": 0.5365,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "vomiting",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.7575,
+    "margin": 0.6704,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "vomiting",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9763,
+    "margin": 0.9558,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "vomiting",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.7607,
+    "margin": 0.541,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "muscle_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Demam",
+    "confidence": 0.7485,
+    "margin": 0.5359,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "muscle_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Demam",
+    "confidence": 0.7247,
+    "margin": 0.4814,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "muscle_pain",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Demam",
+    "confidence": 0.7424,
+    "margin": 0.5526,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "muscle_pain",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Demam",
+    "confidence": 0.8936,
+    "margin": 0.8155,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "muscle_pain",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Demam",
+    "confidence": 0.7325,
+    "margin": 0.5361,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "muscle_pain",
+      "diarrhea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "answer": "Demam",
+    "confidence": 0.7592,
+    "margin": 0.5974,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "muscle_pain",
+      "vomiting",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Demam",
+    "confidence": 0.8424,
+    "margin": 0.7184,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "headache",
+      "muscle_pain",
+      "nausea"
+    ],
+    "vector": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Demam",
+    "confidence": 0.7082,
+    "margin": 0.5114,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9906,
+    "margin": 0.987,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.7313,
+    "margin": 0.6361,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.7481,
+    "margin": 0.6484,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "stomach_pain",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9579,
+    "margin": 0.9221,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9471,
+    "margin": 0.9245,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "diarrhea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.924,
+    "margin": 0.8913,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "diarrhea",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9774,
+    "margin": 0.9622,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9946,
+    "margin": 0.9901,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "diarrhea",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "answer": "Diare",
+    "confidence": 0.987,
+    "margin": 0.9796,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "diarrhea",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9836,
+    "margin": 0.9699,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "vomiting",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Alergi",
+    "confidence": 0.7404,
+    "margin": 0.6614,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "vomiting",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9933,
+    "margin": 0.9913,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "vomiting",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9631,
+    "margin": 0.9441,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "vomiting",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Maag",
+    "confidence": 0.9568,
+    "margin": 0.9418,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "vomiting",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9677,
+    "margin": 0.9569,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "vomiting",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9792,
+    "margin": 0.9722,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "vomiting",
+      "diarrhea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "answer": "Diare",
+    "confidence": 0.875,
+    "margin": 0.8143,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "vomiting",
+      "diarrhea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9767,
+    "margin": 0.9621,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "vomiting",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9889,
+    "margin": 0.9778,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "nausea",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9888,
+    "margin": 0.9816,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "nausea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9936,
+    "margin": 0.9912,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "nausea",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Maag",
+    "confidence": 0.9908,
+    "margin": 0.9872,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "nausea",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9883,
+    "margin": 0.9836,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "nausea",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9814,
+    "margin": 0.9726,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "nausea",
+      "diarrhea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "answer": "Diare",
+    "confidence": 0.9679,
+    "margin": 0.9491,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "nausea",
+      "diarrhea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9895,
+    "margin": 0.9839,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "nausea",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.8727,
+    "margin": 0.7457,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "nausea",
+      "vomiting"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.8838,
+    "margin": 0.8374,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "nausea",
+      "vomiting",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Maag",
+    "confidence": 0.8779,
+    "margin": 0.8153,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "nausea",
+      "vomiting",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.7892,
+    "margin": 0.6507,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "nausea",
+      "vomiting",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9981,
+    "margin": 0.9968,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "nausea",
+      "vomiting",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9961,
+    "margin": 0.9926,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "muscle_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.7435,
+    "margin": 0.564,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "muscle_pain",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9773,
+    "margin": 0.9677,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "muscle_pain",
+      "vomiting"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.7742,
+    "margin": 0.6179,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "muscle_pain",
+      "vomiting",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.7688,
+    "margin": 0.6518,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "muscle_pain",
+      "vomiting",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.8212,
+    "margin": 0.7209,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "muscle_pain",
+      "nausea"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.7088,
+    "margin": 0.475,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "muscle_pain",
+      "nausea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.7913,
+    "margin": 0.699,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "muscle_pain",
+      "nausea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.8085,
+    "margin": 0.7273,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "muscle_pain",
+      "nausea",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.8555,
+    "margin": 0.7909,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "headache",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.7127,
+    "margin": 0.4889,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "headache",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.735,
+    "margin": 0.5091,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "headache",
+      "diarrhea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.7091,
+    "margin": 0.4751,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "headache",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.8998,
+    "margin": 0.8218,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "headache",
+      "vomiting"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.7996,
+    "margin": 0.6183,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "headache",
+      "nausea"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.9369,
+    "margin": 0.8794,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "headache",
+      "nausea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.9654,
+    "margin": 0.9432,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "headache",
+      "nausea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.9259,
+    "margin": 0.872,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "headache",
+      "nausea",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.9067,
+    "margin": 0.8487,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "headache",
+      "nausea",
+      "vomiting"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.9265,
+    "margin": 0.8678,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "headache",
+      "muscle_pain"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Demam",
+    "confidence": 0.7023,
+    "margin": 0.5318,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "sore_throat",
+      "headache",
+      "muscle_pain",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Demam",
+    "confidence": 0.8441,
+    "margin": 0.7806,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.9338,
+    "margin": 0.8935,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.7169,
+    "margin": 0.4416,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Alergi",
+    "confidence": 0.8503,
+    "margin": 0.7053,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9991,
+    "margin": 0.9982,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.7163,
+    "margin": 0.53,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.7148,
+    "margin": 0.5036,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "stomach_pain",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9986,
+    "margin": 0.9978,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "diarrhea",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9967,
+    "margin": 0.9939,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.8879,
+    "margin": 0.8237,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "diarrhea",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.768,
+    "margin": 0.6102,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "vomiting"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.9351,
+    "margin": 0.9092,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "vomiting",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9149,
+    "margin": 0.8346,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "vomiting",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9997,
+    "margin": 0.9995,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "vomiting",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.8486,
+    "margin": 0.7504,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "vomiting",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.7463,
+    "margin": 0.6177,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "vomiting",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9295,
+    "margin": 0.8612,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "nausea"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8863,
+    "margin": 0.8447,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "nausea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.8279,
+    "margin": 0.6979,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "nausea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Alergi",
+    "confidence": 0.8973,
+    "margin": 0.8152,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "nausea",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9997,
+    "margin": 0.9996,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "nausea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9184,
+    "margin": 0.8739,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "nausea",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Maag",
+    "confidence": 0.8349,
+    "margin": 0.7181,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "nausea",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.7642,
+    "margin": 0.6218,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "nausea",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9361,
+    "margin": 0.8927,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "nausea",
+      "diarrhea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "answer": "Diare",
+    "confidence": 0.788,
+    "margin": 0.6597,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "nausea",
+      "diarrhea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9157,
+    "margin": 0.8605,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "nausea",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.8926,
+    "margin": 0.7904,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "nausea",
+      "vomiting",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Alergi",
+    "confidence": 0.7782,
+    "margin": 0.6402,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "nausea",
+      "vomiting",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9916,
+    "margin": 0.984,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "nausea",
+      "vomiting",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9857,
+    "margin": 0.9737,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "muscle_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Alergi",
+    "confidence": 0.8313,
+    "margin": 0.7351,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "muscle_pain",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.995,
+    "margin": 0.9918,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "muscle_pain",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.7861,
+    "margin": 0.6934,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "muscle_pain",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.8249,
+    "margin": 0.7064,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "muscle_pain",
+      "vomiting"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.7757,
+    "margin": 0.6811,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "muscle_pain",
+      "vomiting",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Alergi",
+    "confidence": 0.7261,
+    "margin": 0.5108,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "muscle_pain",
+      "nausea"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Nyeri Otot",
+    "confidence": 0.7886,
+    "margin": 0.714,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Nyeri Otot"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "muscle_pain",
+      "nausea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Alergi",
+    "confidence": 0.7209,
+    "margin": 0.5128,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "muscle_pain",
+      "nausea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.8368,
+    "margin": 0.7528,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "muscle_pain",
+      "nausea",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.8202,
+    "margin": 0.6917,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "headache",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9879,
+    "margin": 0.9781,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "headache",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.942,
+    "margin": 0.9129,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "headache",
+      "vomiting",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.7606,
+    "margin": 0.6127,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "headache",
+      "vomiting",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Alergi",
+    "confidence": 0.7371,
+    "margin": 0.5611,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "headache",
+      "vomiting",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.8508,
+    "margin": 0.7727,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "headache",
+      "nausea"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.7735,
+    "margin": 0.6108,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "headache",
+      "nausea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.8759,
+    "margin": 0.7812,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "headache",
+      "nausea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.8784,
+    "margin": 0.8021,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "headache",
+      "nausea",
+      "vomiting"
+    ],
+    "vector": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.8129,
+    "margin": 0.7021,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.9832,
+    "margin": 0.9687,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Pilek",
+    "confidence": 0.9438,
+    "margin": 0.9032,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.7652,
+    "margin": 0.5403,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9243,
+    "margin": 0.8495,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.9519,
+    "margin": 0.9144,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8968,
+    "margin": 0.8389,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.9401,
+    "margin": 0.9081,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.903,
+    "margin": 0.8456,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "diarrhea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "answer": "Pilek",
+    "confidence": 0.9292,
+    "margin": 0.877,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "diarrhea",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.9518,
+    "margin": 0.9304,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.7438,
+    "margin": 0.5281,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "vomiting"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.9854,
+    "margin": 0.9734,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "vomiting",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8824,
+    "margin": 0.7971,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "vomiting",
+      "itching"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8607,
+    "margin": 0.7284,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "vomiting",
+      "diarrhea"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.7726,
+    "margin": 0.6058,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "nausea"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.9726,
+    "margin": 0.9496,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "nausea",
+      "rash"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8363,
+    "margin": 0.6939,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "nausea",
+      "stomach_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.7016,
+    "margin": 0.4671,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "nausea",
+      "vomiting"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8625,
+    "margin": 0.7844,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "runny_nose",
+      "sore_throat",
+      "headache",
+      "muscle_pain"
+    ],
+    "vector": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.9264,
+    "margin": 0.8947,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "itching"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Alergi",
+    "confidence": 0.8418,
+    "margin": 0.7859,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9982,
+    "margin": 0.9975,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.7682,
+    "margin": 0.5985,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "stomach_pain",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9815,
+    "margin": 0.9639,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "diarrhea"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.8526,
+    "margin": 0.8116,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "diarrhea",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.995,
+    "margin": 0.9926,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9805,
+    "margin": 0.9648,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "diarrhea",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "answer": "Diare",
+    "confidence": 0.8894,
+    "margin": 0.8047,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "diarrhea",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9232,
+    "margin": 0.8794,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "vomiting",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.763,
+    "margin": 0.6859,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "vomiting",
+      "itching"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9017,
+    "margin": 0.8608,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "vomiting",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9989,
+    "margin": 0.9981,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "vomiting",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9613,
+    "margin": 0.9424,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "vomiting",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Maag",
+    "confidence": 0.9072,
+    "margin": 0.8368,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "vomiting",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9546,
+    "margin": 0.9218,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "vomiting",
+      "diarrhea"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9711,
+    "margin": 0.9603,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "vomiting",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9401,
+    "margin": 0.8808,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "nausea",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.992,
+    "margin": 0.9857,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "nausea",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9779,
+    "margin": 0.9701,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "nausea",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Maag",
+    "confidence": 0.9739,
+    "margin": 0.9615,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "nausea",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9757,
+    "margin": 0.9659,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "nausea",
+      "diarrhea"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9653,
+    "margin": 0.946,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "nausea",
+      "diarrhea",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "answer": "Diare",
+    "confidence": 0.9023,
+    "margin": 0.846,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "nausea",
+      "diarrhea",
+      "itching"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9093,
+    "margin": 0.8568,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "nausea",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.8412,
+    "margin": 0.6831,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "nausea",
+      "vomiting"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.8616,
+    "margin": 0.7685,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "nausea",
+      "vomiting",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Maag",
+    "confidence": 0.8241,
+    "margin": 0.6901,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "nausea",
+      "vomiting",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.9972,
+    "margin": 0.9954,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "nausea",
+      "vomiting",
+      "diarrhea"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9871,
+    "margin": 0.9753,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "muscle_pain",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.8552,
+    "margin": 0.7695,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "muscle_pain",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Demam",
+    "confidence": 0.7145,
+    "margin": 0.592,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "muscle_pain",
+      "nausea",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.7032,
+    "margin": 0.5675,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "headache",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.8844,
+    "margin": 0.8198,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "headache",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9532,
+    "margin": 0.9322,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "headache",
+      "nausea"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.8191,
+    "margin": 0.7118,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "headache",
+      "nausea",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.8304,
+    "margin": 0.7714,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "headache",
+      "nausea",
+      "itching"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.781,
+    "margin": 0.6682,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "headache",
+      "nausea",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.7945,
+    "margin": 0.6334,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "headache",
+      "nausea",
+      "diarrhea"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.867,
+    "margin": 0.7957,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "headache",
+      "nausea",
+      "vomiting"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Sakit Kepala",
+    "confidence": 0.7361,
+    "margin": 0.6265,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Diare",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "headache",
+      "muscle_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Demam",
+    "confidence": 0.8615,
+    "margin": 0.7861,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "headache",
+      "muscle_pain",
+      "itching"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Demam",
+    "confidence": 0.7996,
+    "margin": 0.6668,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "headache",
+      "muscle_pain",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Demam",
+    "confidence": 0.7378,
+    "margin": 0.5142,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "headache",
+      "muscle_pain",
+      "diarrhea"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Demam",
+    "confidence": 0.8696,
+    "margin": 0.8008,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "headache",
+      "muscle_pain",
+      "vomiting"
+    ],
+    "vector": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Demam",
+    "confidence": 0.7507,
+    "margin": 0.5486,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Flu",
+    "confidence": 0.7434,
+    "margin": 0.531,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.8471,
+    "margin": 0.7379,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Flu",
+    "confidence": 0.7195,
+    "margin": 0.4813,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "diarrhea",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "answer": "Flu",
+    "confidence": 0.9251,
+    "margin": 0.8584,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "diarrhea",
+      "itching"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.8854,
+    "margin": 0.814,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "diarrhea",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.9757,
+    "margin": 0.9588,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "vomiting"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.7043,
+    "margin": 0.4288,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "vomiting",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Flu",
+    "confidence": 0.8923,
+    "margin": 0.8274,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "vomiting",
+      "itching"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.7472,
+    "margin": 0.5708,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "vomiting",
+      "diarrhea"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.7129,
+    "margin": 0.5073,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "nausea",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Maag",
+    "confidence": 0.8957,
+    "margin": 0.8299,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "nausea",
+      "diarrhea"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Diare",
+    "confidence": 0.875,
+    "margin": 0.8123,
+    "candidates": [
+      "Diare",
+      "Maag",
+      "Pilek",
+      "Sakit Kepala"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "nausea",
+      "vomiting"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.7265,
+    "margin": 0.5186,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "muscle_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.8592,
+    "margin": 0.7679,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "muscle_pain",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Flu",
+    "confidence": 0.977,
+    "margin": 0.9623,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "muscle_pain",
+      "itching"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.9605,
+    "margin": 0.9332,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "muscle_pain",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.9308,
+    "margin": 0.8887,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "muscle_pain",
+      "diarrhea"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.8419,
+    "margin": 0.7492,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "muscle_pain",
+      "vomiting"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.9405,
+    "margin": 0.9034,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "muscle_pain",
+      "nausea"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.8136,
+    "margin": 0.723,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "headache"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.7706,
+    "margin": 0.6328,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "headache",
+      "rash"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Flu",
+    "confidence": 0.8656,
+    "margin": 0.7842,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "headache",
+      "itching"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.9261,
+    "margin": 0.8812,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "headache",
+      "vomiting"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.8048,
+    "margin": 0.7068,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "sore_throat",
+      "headache",
+      "muscle_pain"
+    ],
+    "vector": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.8725,
+    "margin": 0.752,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.876,
+    "margin": 0.7562,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "rash"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Pilek",
+    "confidence": 0.841,
+    "margin": 0.7035,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "itching"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8492,
+    "margin": 0.7582,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "itching",
+      "rash"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "answer": "Alergi",
+    "confidence": 0.9872,
+    "margin": 0.9747,
+    "candidates": [
+      "Alergi",
+      "Demam",
+      "Maag",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8815,
+    "margin": 0.783,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "stomach_pain",
+      "rash"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8714,
+    "margin": 0.7824,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "stomach_pain",
+      "itching"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8371,
+    "margin": 0.772,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "diarrhea"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8248,
+    "margin": 0.6734,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "diarrhea",
+      "rash"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8387,
+    "margin": 0.7202,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "diarrhea",
+      "itching"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8606,
+    "margin": 0.7917,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "vomiting"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.9007,
+    "margin": 0.8042,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "vomiting",
+      "rash"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8311,
+    "margin": 0.6939,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "vomiting",
+      "itching"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.7984,
+    "margin": 0.6432,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "vomiting",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8063,
+    "margin": 0.6833,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "vomiting",
+      "diarrhea"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.701,
+    "margin": 0.4957,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "nausea"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8246,
+    "margin": 0.6548,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "nausea",
+      "rash"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8453,
+    "margin": 0.7269,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "nausea",
+      "itching"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.772,
+    "margin": 0.659,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "nausea",
+      "vomiting"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.7211,
+    "margin": 0.4977,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "muscle_pain"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.885,
+    "margin": 0.7947,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "muscle_pain",
+      "rash"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Flu",
+    "confidence": 0.8497,
+    "margin": 0.7431,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "muscle_pain",
+      "itching"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.7869,
+    "margin": 0.6573,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "muscle_pain",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.8316,
+    "margin": 0.6915,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "muscle_pain",
+      "diarrhea"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.8934,
+    "margin": 0.8449,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "muscle_pain",
+      "vomiting"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.8118,
+    "margin": 0.6415,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "muscle_pain",
+      "nausea"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.7507,
+    "margin": 0.5485,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "headache",
+      "itching"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.7787,
+    "margin": 0.6605,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "headache",
+      "diarrhea"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.8308,
+    "margin": 0.7197,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "headache",
+      "nausea"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.7161,
+    "margin": 0.5861,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "headache",
+      "muscle_pain"
+    ],
+    "vector": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.9408,
+    "margin": 0.8888,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "sore_throat"
+    ],
+    "vector": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8607,
+    "margin": 0.7217,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "sore_throat",
+      "rash"
+    ],
+    "vector": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8342,
+    "margin": 0.6707,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "sore_throat",
+      "itching"
+    ],
+    "vector": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8602,
+    "margin": 0.7231,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "sore_throat",
+      "stomach_pain"
+    ],
+    "vector": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.919,
+    "margin": 0.8385,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "sore_throat",
+      "diarrhea"
+    ],
+    "vector": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.7812,
+    "margin": 0.5637,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "sore_throat",
+      "vomiting"
+    ],
+    "vector": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8754,
+    "margin": 0.751,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "sore_throat",
+      "nausea"
+    ],
+    "vector": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Pilek",
+    "confidence": 0.8429,
+    "margin": 0.686,
+    "candidates": [
+      "Alergi",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "sore_throat",
+      "muscle_pain"
+    ],
+    "vector": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.9421,
+    "margin": 0.8853,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  },
+  {
+    "symptoms": [
+      "cough",
+      "runny_nose",
+      "sore_throat",
+      "headache"
+    ],
+    "vector": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "answer": "Flu",
+    "confidence": 0.8664,
+    "margin": 0.7354,
+    "candidates": [
+      "Demam",
+      "Flu",
+      "Nyeri Otot",
+      "Pilek"
+    ]
+  }
+]

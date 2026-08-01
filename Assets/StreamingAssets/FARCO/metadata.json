@@ -1,0 +1,85 @@
+{
+  "model_version": "farco-symptom-mlp-v1",
+  "feature_order": [
+    "cough",
+    "runny_nose",
+    "sore_throat",
+    "headache",
+    "muscle_pain",
+    "nausea",
+    "vomiting",
+    "diarrhea",
+    "stomach_pain",
+    "itching",
+    "rash"
+  ],
+  "class_order": [
+    "Alergi",
+    "Demam",
+    "Diare",
+    "Flu",
+    "Maag",
+    "Nyeri Otot",
+    "Pilek",
+    "Sakit Kepala"
+  ],
+  "input_shape": [
+    null,
+    11
+  ],
+  "onnx_input_name": "input",
+  "onnx_outputs": [
+    "probabilities"
+  ],
+  "onnx_opset": 15,
+  "gate": {
+    "min_top1": 0.7,
+    "min_margin": 0.2,
+    "min_symptoms": 1,
+    "max_symptoms": 4
+  },
+  "distractor_map": {
+    "Alergi": [
+      "Pilek",
+      "Demam",
+      "Maag"
+    ],
+    "Demam": [
+      "Nyeri Otot",
+      "Sakit Kepala",
+      "Flu"
+    ],
+    "Diare": [
+      "Maag",
+      "Sakit Kepala",
+      "Pilek"
+    ],
+    "Flu": [
+      "Pilek",
+      "Demam",
+      "Nyeri Otot"
+    ],
+    "Maag": [
+      "Diare",
+      "Pilek",
+      "Nyeri Otot"
+    ],
+    "Nyeri Otot": [
+      "Demam",
+      "Alergi",
+      "Diare"
+    ],
+    "Pilek": [
+      "Flu",
+      "Alergi",
+      "Nyeri Otot"
+    ],
+    "Sakit Kepala": [
+      "Demam",
+      "Alergi",
+      "Diare"
+    ]
+  },
+  "holdout_accuracy": 0.8407,
+  "playable_cases": 338
+}

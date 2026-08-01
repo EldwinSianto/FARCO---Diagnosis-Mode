@@ -1,0 +1,316 @@
+{
+  "ttv_order": [
+    "temperature_c",
+    "heart_rate_bpm",
+    "spo2_percent",
+    "respiratory_rate",
+    "systolic_bp",
+    "diastolic_bp"
+  ],
+  "profiles": {
+    "Alergi": {
+      "temperature_c": {
+        "min": 36.3,
+        "max": 37.4,
+        "mean": 36.8,
+        "std": 0.32
+      },
+      "heart_rate_bpm": {
+        "min": 70.0,
+        "max": 95.0,
+        "mean": 82.7,
+        "std": 7.41
+      },
+      "spo2_percent": {
+        "min": 97.0,
+        "max": 100.0,
+        "mean": 98.5,
+        "std": 1.12
+      },
+      "respiratory_rate": {
+        "min": 16.0,
+        "max": 22.0,
+        "mean": 18.9,
+        "std": 2.01
+      },
+      "systolic_bp": {
+        "min": 100.0,
+        "max": 130.0,
+        "mean": 115.4,
+        "std": 9.03
+      },
+      "diastolic_bp": {
+        "min": 65.0,
+        "max": 85.0,
+        "mean": 74.7,
+        "std": 6.01
+      }
+    },
+    "Demam": {
+      "temperature_c": {
+        "min": 38.0,
+        "max": 40.2,
+        "mean": 39.1,
+        "std": 0.63
+      },
+      "heart_rate_bpm": {
+        "min": 95.0,
+        "max": 120.0,
+        "mean": 107.9,
+        "std": 7.47
+      },
+      "spo2_percent": {
+        "min": 96.0,
+        "max": 99.0,
+        "mean": 97.5,
+        "std": 1.12
+      },
+      "respiratory_rate": {
+        "min": 20.0,
+        "max": 26.0,
+        "mean": 23.0,
+        "std": 1.99
+      },
+      "systolic_bp": {
+        "min": 105.0,
+        "max": 130.0,
+        "mean": 117.5,
+        "std": 7.46
+      },
+      "diastolic_bp": {
+        "min": 65.0,
+        "max": 85.0,
+        "mean": 75.2,
+        "std": 6.12
+      }
+    },
+    "Diare": {
+      "temperature_c": {
+        "min": 36.8,
+        "max": 38.3,
+        "mean": 37.5,
+        "std": 0.44
+      },
+      "heart_rate_bpm": {
+        "min": 90.0,
+        "max": 115.0,
+        "mean": 102.6,
+        "std": 7.34
+      },
+      "spo2_percent": {
+        "min": 96.0,
+        "max": 100.0,
+        "mean": 97.9,
+        "std": 1.42
+      },
+      "respiratory_rate": {
+        "min": 18.0,
+        "max": 24.0,
+        "mean": 21.1,
+        "std": 2.01
+      },
+      "systolic_bp": {
+        "min": 95.0,
+        "max": 120.0,
+        "mean": 107.6,
+        "std": 7.35
+      },
+      "diastolic_bp": {
+        "min": 60.0,
+        "max": 80.0,
+        "mean": 70.0,
+        "std": 5.97
+      }
+    },
+    "Flu": {
+      "temperature_c": {
+        "min": 37.8,
+        "max": 39.2,
+        "mean": 38.5,
+        "std": 0.41
+      },
+      "heart_rate_bpm": {
+        "min": 90.0,
+        "max": 115.0,
+        "mean": 102.5,
+        "std": 7.49
+      },
+      "spo2_percent": {
+        "min": 95.0,
+        "max": 99.0,
+        "mean": 97.0,
+        "std": 1.41
+      },
+      "respiratory_rate": {
+        "min": 18.0,
+        "max": 24.0,
+        "mean": 21.0,
+        "std": 1.99
+      },
+      "systolic_bp": {
+        "min": 100.0,
+        "max": 130.0,
+        "mean": 115.0,
+        "std": 8.95
+      },
+      "diastolic_bp": {
+        "min": 65.0,
+        "max": 85.0,
+        "mean": 75.3,
+        "std": 6.05
+      }
+    },
+    "Maag": {
+      "temperature_c": {
+        "min": 36.3,
+        "max": 37.3,
+        "mean": 36.8,
+        "std": 0.29
+      },
+      "heart_rate_bpm": {
+        "min": 70.0,
+        "max": 100.0,
+        "mean": 85.3,
+        "std": 8.86
+      },
+      "spo2_percent": {
+        "min": 97.0,
+        "max": 100.0,
+        "mean": 98.5,
+        "std": 1.11
+      },
+      "respiratory_rate": {
+        "min": 16.0,
+        "max": 20.0,
+        "mean": 18.1,
+        "std": 1.43
+      },
+      "systolic_bp": {
+        "min": 100.0,
+        "max": 135.0,
+        "mean": 117.5,
+        "std": 10.35
+      },
+      "diastolic_bp": {
+        "min": 65.0,
+        "max": 90.0,
+        "mean": 77.8,
+        "std": 7.53
+      }
+    },
+    "Nyeri Otot": {
+      "temperature_c": {
+        "min": 36.5,
+        "max": 38.0,
+        "mean": 37.3,
+        "std": 0.44
+      },
+      "heart_rate_bpm": {
+        "min": 75.0,
+        "max": 100.0,
+        "mean": 87.4,
+        "std": 7.44
+      },
+      "spo2_percent": {
+        "min": 97.0,
+        "max": 100.0,
+        "mean": 98.5,
+        "std": 1.12
+      },
+      "respiratory_rate": {
+        "min": 16.0,
+        "max": 20.0,
+        "mean": 18.0,
+        "std": 1.41
+      },
+      "systolic_bp": {
+        "min": 100.0,
+        "max": 130.0,
+        "mean": 115.3,
+        "std": 8.89
+      },
+      "diastolic_bp": {
+        "min": 65.0,
+        "max": 85.0,
+        "mean": 75.0,
+        "std": 6.07
+      }
+    },
+    "Pilek": {
+      "temperature_c": {
+        "min": 36.4,
+        "max": 37.8,
+        "mean": 37.1,
+        "std": 0.41
+      },
+      "heart_rate_bpm": {
+        "min": 70.0,
+        "max": 95.0,
+        "mean": 82.6,
+        "std": 7.6
+      },
+      "spo2_percent": {
+        "min": 97.0,
+        "max": 100.0,
+        "mean": 98.5,
+        "std": 1.13
+      },
+      "respiratory_rate": {
+        "min": 16.0,
+        "max": 20.0,
+        "mean": 18.0,
+        "std": 1.42
+      },
+      "systolic_bp": {
+        "min": 100.0,
+        "max": 130.0,
+        "mean": 115.2,
+        "std": 8.9
+      },
+      "diastolic_bp": {
+        "min": 65.0,
+        "max": 85.0,
+        "mean": 74.8,
+        "std": 5.97
+      }
+    },
+    "Sakit Kepala": {
+      "temperature_c": {
+        "min": 36.3,
+        "max": 37.5,
+        "mean": 36.9,
+        "std": 0.35
+      },
+      "heart_rate_bpm": {
+        "min": 70.0,
+        "max": 95.0,
+        "mean": 82.7,
+        "std": 7.48
+      },
+      "spo2_percent": {
+        "min": 97.0,
+        "max": 100.0,
+        "mean": 98.5,
+        "std": 1.13
+      },
+      "respiratory_rate": {
+        "min": 16.0,
+        "max": 20.0,
+        "mean": 18.1,
+        "std": 1.42
+      },
+      "systolic_bp": {
+        "min": 110.0,
+        "max": 145.0,
+        "mean": 127.6,
+        "std": 10.42
+      },
+      "diastolic_bp": {
+        "min": 70.0,
+        "max": 95.0,
+        "mean": 82.8,
+        "std": 7.53
+      }
+    }
+  }
+}
