@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using FarcoDiagnosis.Audio;
 using FarcoDiagnosis.Data;
 using FarcoDiagnosis.DiagnosisMode;
 using TMPro;
@@ -74,7 +75,20 @@ namespace FarcoDiagnosis.UI
 
             string id = _text.textInfo.linkInfo[idx].GetLinkID();
 
-            if (!_selected.Add(id)) _selected.Remove(id);
+            bool ditandai = _selected.Add(id);
+            if (!ditandai) _selected.Remove(id);
+
+            // BUNYINYA HARUS SAMA untuk gejala asli maupun decoy.
+            //
+            // Kalau klik ke frasa decoy (negasi / masa lampau) berbunyi beda,
+            // pemain mendapat umpan balik gratis soal jawabannya dan seluruh
+            // sistem decoy runtuh - simulasi menunjukkan tanpa decoy yang
+            // berfungsi, spam-click bisa mencapai ~100% benar.
+            //
+            // Jangan pernah bercabang di sini berdasarkan
+            // FeatureSchema.SymptomOrder.Contains(id).
+            if (SfxPlayer.Instance != null)
+                SfxPlayer.Instance.PlaySymptomTag(ditandai);
 
             Repaint();
             OnSelectionChanged?.Invoke(_selected.Count);

@@ -127,6 +127,52 @@ namespace FarcoDiagnosis.DiagnosisMode
                 p.diastolicBp = p.systolicBp - 30f;
         }
 
+        /// <summary>
+        /// Apakah TTV pasien masih mungkin untuk kondisi ini?
+        ///
+        /// Dipakai untuk menilai eliminasi pemain. Deterministik: satu saja nilai
+        /// di luar rentang [min, max] profil, kondisi itu mustahil.
+        ///
+        /// HANYA memeriksa suhu, denyut jantung, dan frekuensi napas.
+        ///
+        /// SpO2 dan tekanan darah SENGAJA diabaikan. Ketiganya cuma menyumbang
+        /// sisa 1,76 vs 1,91 kandidat - hampir tidak menambah daya pisah - tapi
+        /// menggandakan ukuran tabel di guidebook dari 24 sel jadi 48. Kalau
+        /// keenamnya diperiksa sementara guidebook hanya memuat tiga, pemain bisa
+        /// mengeliminasi dengan benar menurut buku lalu dinilai keliru oleh sistem,
+        /// tanpa cara apapun untuk mengetahui penyebabnya.
+        ///
+        /// Kalau nanti guidebook diperluas ke enam fitur, tinggal aktifkan lagi
+        /// tiga baris yang dikomentari di bawah.
+        ///
+        /// Catatan penting: karena ApplyTtv() menyampel dari profil KELAS JAWABAN,
+        /// jawaban benar dijamin selalu konsisten. Konsekuensinya sekitar 51% kasus
+        /// hanya menyisakan satu kandidat setelah eliminasi yang benar — artinya
+        /// separuh pemain bisa mendapat jawaban dari mekanik ini saja, tanpa
+        /// membaca narasi. Kalau itu tidak diinginkan, lebarkan rentang di
+        /// ttv_profiles.json sampai saling tumpang tindih (tidak perlu ubah kode,
+        /// filenya ada di StreamingAssets).
+        /// </summary>
+        public bool IsTtvConsistent(PatientData p, string condition)
+        {
+            if (p == null || !_ttv.TryGetValue(condition, out var prof)) return true;
+
+            return In(prof.temperature_c,    p.temperatureC)
+                && In(prof.heart_rate_bpm,   p.heartRateBpm)
+                && In(prof.respiratory_rate, p.respiratoryRate);
+             // && In(prof.spo2_percent,     p.spo2Percent)
+             // && In(prof.systolic_bp,      p.systolicBp)
+             // && In(prof.diastolic_bp,     p.diastolicBp);
+        }
+
+        static bool In(TtvRange r, float v)
+        {
+            // Toleransi 0.05 karena nilai yang ditampilkan sudah dibulatkan
+            // (Mathf.Round di ApplyTtv). Tanpa ini, nilai yang persis di batas
+            // rentang bisa dianggap di luar hanya karena pembulatan.
+            return r != null && v >= r.min - 0.05f && v <= r.max + 0.05f;
+        }
+
         /// <summary>Normal(mean, std) di-clamp ke [min, max] kelas — sama seperti dataset.</summary>
         float Sample(TtvRange r)
         {
